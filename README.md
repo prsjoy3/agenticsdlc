@@ -54,7 +54,7 @@ Organize your project using tactical DDD, ports and adapters, or any other best 
 
 ### Give Agents a Way to Verify Its Work
 
-Whether the implementation is happening on a developer machine or in a cloud agent as a part of a [loop](#automate-with-loops), it is important for the agent to verify its work as fast as possible—not just unit tests. It should be higher-level tests, UI tests, and also linting and style checks that are hooked as a part of the build / pre-commit hooks. It is important to give agents a fast feedback loop so that they can run tests locally and self-correct before you ever look at the code; otherwise, you're the bottleneck. E2E tests, or tests that run at the highest possible seam (as Matt Pocock puts it), and property tests could be worthwhile additions to unit tests.
+Whether the implementation is happening on a developer machine or in a cloud agent as a part of a [loop](#automate-with-loops), it is important for the agent to verify its work as fast as possible—not just unit tests. It should be higher-level tests, UI tests, and also linting and style checks that are hooked as a part of the build / pre-commit hooks. It is important to give agents a fast feedback loop so that they can run tests locally and self-correct before you ever look at the code; otherwise, you're the bottleneck. E2E tests, or tests that run at the highest level that can be used to test the application effectively, and property tests could be worthwhile additions to unit tests.
 
 Of late, there has been a lot of interest in using [Lean](https://lean-lang.org/) and [TLA+](https://learntla.com/) to formally verify application logic.
 
