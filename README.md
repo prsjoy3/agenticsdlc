@@ -62,6 +62,8 @@ The coding agent should also attach proofs of its verification on a pull request
 
 Humans reviewing code diffs can soon become a bottleneck and need intelligent ways to be selective. Until there are good ways to do this, human reviews on a PR should focus on reviewing proofs and [durable decisions](https://www.shubhro.com/durable-decisions/), and the code diff for any mission-critical PRs / codebases.
 
+In some of the internal testing done within Anthropic, giving agents a way to verify their work improved task success rates. Having a separate grader check Claude's work against a rubric improved task success by up to 10 points over a standard prompting loop, with the largest gains on the hardest problems ([How the Claude Code team thinks about verification](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/)).
+
 ### Adopt Spec-Driven Development
 
 Currently, the default mode in most places is to stay in the loop and prompt agents every step of the way. A person with a great software engineering fundamentals can be highly productive with this approach. There are alternatives to consider to structure and scale this process, in most cases this is not a single person activity in a larger enterprise. This is where Spec-driven Development as a methodology can be considered, and an essential way to get better benefits from software factory.
@@ -113,3 +115,4 @@ While there will be gains by adopting AI in software development, it is still im
 - [Software engineering after code becomes cheap with Satya Nadella (The Pragmatic Engineer)](https://youtu.be/0NE89Nzfk20) — cited in How AI Is Changing Software Development
 - [Passing 100 PRs in a week (Will Larson, lethain.com)](https://lethain.com/passing-100-prs-in-a-week/) — cited in How AI Is Changing Software Development
 - [Durable Decisions (Shubhro Saha)](https://www.shubhro.com/durable-decisions/) — cited in How AI Is Changing Software Development
+- [How the Claude Code team thinks about verification (Addy Osmani, claude.dev)](https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/) — cited in Give Agents a Way to Verify Its Work
